@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Tracker - Calendar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💰 MONEY TRACKER</h1>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="index.html">Home</a>
+            <a class="active" href="calendar.html">Calendar</a>
+            <a href="chart.html">Pie Chart</a>
+            <a href="expenses.html">Expense List</a>
+        </nav>
+    </header>
+
+    <div class="card">
+        <h2>Calendar</h2>
+        <div class="calendar">
+            <div class="calendar-header">
+                <button class="calendar-nav" id="prevMonth">◀ Prev</button>
+                <h3 id="currentMonth" style="color: var(--text-primary); font-size: 1.1rem;"></h3>
+                <button class="calendar-nav" id="nextMonth">Next ▶</button>
+            </div>
+            <div class="calendar-grid">
+                <div class="calendar-day-label">Sun</div>
+                <div class="calendar-day-label">Mon</div>
+                <div class="calendar-day-label">Tue</div>
+                <div class="calendar-day-label">Wed</div>
+                <div class="calendar-day-label">Thu</div>
+                <div class="calendar-day-label">Fri</div>
+                <div class="calendar-day-label">Sat</div>
+            </div>
+            <div class="calendar-grid" id="calendarDays"></div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
